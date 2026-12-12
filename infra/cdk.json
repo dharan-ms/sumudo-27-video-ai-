@@ -1,0 +1,24 @@
+{
+  "app": "pnpm exec tsx src/bin/app.ts",
+  "watch": {
+    "include": ["**"],
+    "exclude": [
+      "README.md",
+      "cdk*.json",
+      "**/*.d.ts",
+      "**/*.js",
+      "tsconfig.json",
+      "package*",
+      "node_modules",
+      "dist",
+      "cdk.out",
+      "test"
+    ]
+  },
+  "context": {
+    "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+    "@aws-cdk/core:checkSecretUsage": true,
+    "stage": "dev",
+    "stackName": "Sumudo27Dev"
+  }
+}

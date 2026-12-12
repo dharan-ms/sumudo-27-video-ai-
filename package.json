@@ -1,0 +1,25 @@
+{
+  "name": "sumudo27",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Sumudo27 — AI-powered video editing SaaS (AWS serverless)",
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "corepack pnpm -r --filter './packages/*' --filter './apps/*' --filter './infra' run build",
+    "test": "corepack pnpm -r --filter './packages/*' --filter './apps/*' --filter './infra' --filter './tests' run test",
+    "lint": "corepack pnpm -r --filter './packages/*' --filter './apps/*' --filter './infra' run lint",
+    "typecheck": "corepack pnpm -r --filter './packages/*' --filter './apps/*' --filter './infra' run typecheck",
+    "synth": "corepack pnpm --filter @sumudo27/infra synth",
+    "dev": "corepack pnpm --parallel --filter @sumudo27/api --filter @sumudo27/web run dev",
+    "dev:web": "corepack pnpm --filter @sumudo27/web dev",
+    "dev:api": "corepack pnpm --filter @sumudo27/api dev"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

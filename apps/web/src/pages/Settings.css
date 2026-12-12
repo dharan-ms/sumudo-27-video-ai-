@@ -1,0 +1,50 @@
+.settings header {
+  margin-bottom: 1.35rem;
+}
+
+.settings h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.settings-card {
+  padding: 1.2rem;
+  margin-bottom: 0.85rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.settings-card h2 {
+  font-size: 0.8rem;
+  margin-bottom: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.settings-dl {
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.settings-dl div {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.settings-dl dt {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}
+
+.settings-dl dd {
+  margin: 0;
+  word-break: break-all;
+}
+
+.settings-note {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}

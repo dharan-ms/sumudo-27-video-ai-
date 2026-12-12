@@ -1,0 +1,15 @@
+{
+  "name": "@sumudo27/tests",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "build": "echo 'no build'",
+    "lint": "echo 'ok'",
+    "typecheck": "echo 'ok'"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.8"
+  }
+}
